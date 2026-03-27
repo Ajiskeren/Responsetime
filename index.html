@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Reaction Time Test | Kasta & Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⚡ REACTION TEST</h1>
+        <div class="sub">ukur refleksmu & raih kasta tertinggi!</div>
+
+        <div id="testArea" class="test-area">
+            <div class="instruction">🎯 KLIK AREA INI</div>
+            <div class="info-text">untuk memulai tes refleks</div>
+        </div>
+
+        <div id="resultPanel" class="result-panel" style="display: none;">
+            <div>WAKTU REAKSI</div>
+            <div class="reaction-time" id="reactionTimeMs">0 ms</div>
+            <div id="rankDisplay" class="rank-badge">-</div>
+            <div class="save-area">
+                <input type="text" id="playerName" placeholder="Nama kamu" maxlength="20">
+                <button id="saveScoreBtn">💾 SIMPAN KE LEADERBOARD</button>
+            </div>
+        </div>
+
+        <button id="resetBtn" class="reset-btn">🔄 TES BARU / RESET</button>
+
+        <div class="leaderboard">
+            <h3>🏆 LEADERBOARD (tercepat)</h3>
+            <div id="leaderboardTable">
+                <div class="empty-msg">Belum ada skor. Selesaikan tes dan simpan!</div>
+            </div>
+        </div>
+        <footer>Klik area abu-abu → tunggu hijau → klik cepat → lihat kasta & simpan</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
